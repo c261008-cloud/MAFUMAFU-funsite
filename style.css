@@ -1,0 +1,222 @@
+@charset "utf-8";
+
+body {
+  background-color:#000 ;
+   font-family: "Kaisei HarunoUmi", serif;
+}
+
+header {
+  background-color:#000 ;
+  color: #fff;
+  padding: 20px 40px;
+  width: 900px;
+  margin: 50px auto;
+}
+
+
+#contents {
+  width: 768px;
+  margin: 50px auto;
+  padding: 250px 250px;
+  padding-top: 100px;
+  border: 2px solid #f0f0f0;
+  background-color: #2d2a2a;
+}
+
+h1 {
+  background-color: #8d0ce9;
+  color: aliceblue; 
+  box-shadow: 0 0 30px #ff00ff;
+  text-align: center;
+
+}
+
+h2 {
+  background-color: rgb(151, 2, 2);
+  border-radius: 40%;
+  box-shadow: 0 0 5px #fff;
+  color: #fff;
+}
+
+h3 {
+  font-size: 175%;
+  margin: 40px;
+  margin-bottom: 75px;
+  padding: 15px 30px;
+  border: 1px solid #8cb;
+  border-left: 10px solid #0ae;
+  border-right: 10px solid #0ae;
+  background-color: #0ff;
+  color: #000;
+}
+
+h4 {
+  margin: 40px;
+  margin-bottom: 75px;
+  padding: 15px 30px;
+  border: 1px solid #f0f;
+  border-left: 10px solid #f0a;
+  border-right: 10px solid #f0a;
+  background-color: #faf;
+  color: #000;
+  font-size: 140%;
+}
+
+.info {
+  padding-top: 50px;
+  color: #fff;
+}
+
+.naiyou {
+  padding-bottom: 30px;
+}
+
+.gaiyou {
+  font-size : 125%;
+  color:#fff
+}
+
+.syoukai {
+  width: 700px 75px auto;
+}
+
+.imgL {
+  float: left;
+  margin-right: 45px;
+
+}
+
+nav li {
+  list-style-type: none;
+  margin-top: 20px;
+  display: inline-block;
+  width: 180px;
+  margin: 0 20px;
+  
+}
+
+nav a {
+  display: block;
+  padding: 10px;
+  background-color: #0da;
+  border-radius: 8%;
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background: #0aa;
+}
+
+.hero {
+  margin:40px auto;
+  margin-bottom: 100px;
+  border-radius: 50%;
+  padding: 60px 100px;
+  text-align: center;
+  background-color: #673753;
+  background-image: linear-gradient(to bottom,#673759,#673769);
+  width: 800px auto;
+  height: 90px;
+  box-shadow: 0 0 20px #fff;
+  font-size: 105%;
+}
+
+h5 {
+  color: #000;
+  text-align: center;
+  font-size: 120%;
+  background-color: #fff;
+  margin: auto;
+  padding: 15px 10px ;
+  border: 2px  solid #ff00f0;
+}
+
+.Dtop {
+  font-size: 150%;
+}
+
+.mujck {
+  color: #fff;
+  text-align:left ;
+}
+
+.video-container {
+  width: 80%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.video-container iframe {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border: none;
+    padding-top: 5%;
+    padding-bottom: 5%;
+}
+
+.end{
+  background-color: #0ff;
+  background-position: center;
+  width: 900px auto;
+  height: 5px;
+  margin: 0 0 auto;
+  color:#fff;
+  font-size: 110%;
+  text-align: center;
+}
+
+h6{
+  color: #fff;
+  background-color: #fa04fa;
+  width: 750px;
+  height: 150px;
+  margin: auto;
+  border-left: 10px solid #8d0ce9;
+  border-right: 10px solid #8d0ce9;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 150%;
+}
+
+.atm {
+  color: #fedcba;
+}
+
+.oss {
+  color: #fff;
+
+}
+
+.myprofile{
+  color: #fff;
+}
+.Mytop{
+  color: #00d;
+  background-color: yellowgreen;
+  width: 750px;
+  height: 120px;
+  margin: auto;
+  border-left: 10px solid chartreuse;
+  border-right: 10px solid chartreuse;
+  padding-top: 15px;
+  text-align: center;
+  font-size: 190%;
+}
+.myinfo{
+  line-height: 2.5;
+  font-size: 110%;
+}
+.imgR{
+  float: right;
+  margin-left: 45px;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}
